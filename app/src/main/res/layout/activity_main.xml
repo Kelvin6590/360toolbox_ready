@@ -1,0 +1,22 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="40dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="欢迎使用 360 修复工具"
+        android:textSize="24sp"/>
+
+    <TextView
+        android:id="@+id/status"
+        android:text="系统状态：未修复"
+        android:textSize="18sp"
+        android:padding="20dp"/>
+
+    <Button android:id="@+id/btn_fix" android:text="开始修复"/>
+    <Button android:id="@+id/btn_exit" android:text="退出" android:paddingTop="20dp"/>
+
+</LinearLayout>

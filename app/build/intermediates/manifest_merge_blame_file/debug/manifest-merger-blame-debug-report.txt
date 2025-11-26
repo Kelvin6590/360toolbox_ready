@@ -1,0 +1,37 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.fix360"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml
+10
+11    <application
+11-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:4:5-18:19
+12        android:debuggable="true"
+13        android:label="360修复工具" >
+13-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:5:9-32
+14        <activity
+14-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:7:9-16:20
+15            android:name="com.fix360.MainActivity"
+15-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:8:13-41
+16            android:exported="true" >
+16-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:9:13-36
+17            <intent-filter>
+17-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:11:13-14:29
+18                <action android:name="android.intent.action.MAIN" />
+18-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:12:17-69
+18-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:12:25-66
+19
+20                <category android:name="android.intent.category.LAUNCHER" />
+20-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:13:17-77
+20-->/data/data/com.termux/files/home/360toolbox/project/app/src/main/AndroidManifest.xml:13:27-74
+21            </intent-filter>
+22        </activity>
+23    </application>
+24
+25</manifest>
